@@ -10,13 +10,13 @@
   },
   "devDependencies": {
     "@mdx-js/react": "^3.1.1",
-    "@storybook/addon-docs": "^10.6.9",
-    "@storybook/react-vite": "^10.6.9",
+    "@storybook/addon-docs": "10.6.10",
+    "@storybook/react-vite": "10.6.10",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "chromatic": "^18.15.3",
     "concurrently": "^10.0.7",
-    "storybook": "^10.6.9"
+    "storybook": "10.6.10"
   },
   "dependencies": {
     "@navikt/aksel-icons": "^8.23.2",
