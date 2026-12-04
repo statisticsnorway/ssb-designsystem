@@ -20,20 +20,45 @@ updates:
           - '@storybook/*'
           - 'storybook'
           - 'chromatic'
+        update-types:
+          - 'minor'
+          - 'patch'
+
       react:
         patterns:
           - 'react'
           - 'react-dom'
           - '@types/react'
           - '@types/react-dom'
+        update-types:
+          - 'minor'
+          - 'patch'
+
       digdir:
         patterns:
           - '@digdir/*'
+        update-types:
+          - 'minor'
+          - 'patch'
+
+      other-dependencies:
+        patterns:
+          - '*'
+        update-types:
+          - 'minor'
+          - 'patch'
 
   - package-ecosystem: 'github-actions'
     directory: '/'
     schedule:
       interval: 'weekly'
     open-pull-requests-limit: 10
+    commit-message:
+      prefix: 'build: '
+
+  - package-ecosystem: 'docker'
+    directory: '/'
+    schedule:
+      interval: 'weekly'
     commit-message:
       prefix: 'build: '
