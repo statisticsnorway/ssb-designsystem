@@ -74,12 +74,6 @@ const preview: Preview = {
       },
       container: DocsContainerWithTheme,
     },
-    options: {
-      storySort: {
-        order: ['Kom i gang', 'Universell utforming', 'Farger', 'Størrelser', 'Komponenter', 'Hooks'],
-        method: 'alphabetical',
-      },
-    },
   },
   tags: ['autodocs'],
 }

@@ -3,7 +3,9 @@ import customTheme from './docs/customTheme'
 import '@statisticsnorway/design-css/theme'
 
 addons.setConfig({
-  initialActive: 'sidebar',
+  layout: {
+    initialActive: 'sidebar',
+  },
   layoutCustomisations: {
     showPanel: () => false,
   },

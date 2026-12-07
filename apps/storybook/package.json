@@ -4,19 +4,19 @@
   "type": "module",
   "scripts": {
     "dev": "concurrently \"pnpm --filter @statisticsnorway/design-css dev\" \"pnpm dev:only\"",
-    "dev:only": "storybook dev -p 6006",
+    "dev:only": "storybook dev --open -p 6006",
     "build-storybook": "storybook build",
     "chromatic": "chromatic"
   },
   "devDependencies": {
     "@mdx-js/react": "^3.1.1",
-    "@storybook/addon-docs": "10.6.10",
-    "@storybook/react-vite": "10.6.10",
+    "@storybook/addon-docs": "11.0.2",
+    "@storybook/react-vite": "11.0.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
     "chromatic": "^18.15.3",
     "concurrently": "^10.0.7",
-    "storybook": "10.6.10"
+    "storybook": "11.0.2"
   },
   "dependencies": {
     "@navikt/aksel-icons": "^8.23.2",

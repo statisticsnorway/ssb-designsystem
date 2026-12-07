@@ -9,6 +9,9 @@ const config: StorybookConfig = {
   stories: ['../stories/**/*.stories.@(ts|tsx|mdx)', '../stories/**/*.mdx'],
   addons: ['@storybook/addon-docs'],
   staticDirs: ['../assets'],
+  docs: {
+    docsMode: true,
+  },
 
   framework: {
     name: '@storybook/react-vite',
@@ -25,6 +28,12 @@ const config: StorybookConfig = {
 
     return config
   },
+  storySorts: [
+    {
+      order: ['Kom i gang', 'Universell utforming', 'Farger', 'Størrelser', 'Komponenter', 'Hooks'],
+      method: 'alphabetical',
+    },
+  ],
 }
 
 export default config

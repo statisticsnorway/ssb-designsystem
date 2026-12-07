@@ -59,20 +59,24 @@
     font-size: 1.5rem;
   }
 
-  .sidebar-container .sidebar-item :is(a, button) {
-    align-items: center;
-    font: inherit;
+  .sidebar-container .sidebar-item :is(a, button, span) {
+    font-family: inherit;
+    font-size: 1rem;
     font-weight: 400;
-    white-space: pre;
     line-height: 1.5;
   }
 
-  .sidebar-container .sidebar-item a {
-    gap: 0;
+  /* hover: item og subheader, kun når ikke valgt */
+  .sidebar-container .sidebar-item:not([aria-selected='true']):hover::before,
+  .sidebar-container .sidebar-item:not([aria-selected='true'])[data-hovered='true']::before,
+  .sidebar-container .sidebar-subheading:hover::before,
+  .sidebar-container .sidebar-subheading[data-hovered='true']::before {
+    background-color: var(--ds-color-surface-hover) !important;
   }
 
-  .sidebar-container .sidebar-item:hover {
-    background: #b6e8b8;
+  .sidebar-container .sidebar-item:not([aria-selected='true']):hover,
+  .sidebar-container .sidebar-subheading:hover {
+    color: var(--ds-color-text-default) !important;
   }
 
   /**
