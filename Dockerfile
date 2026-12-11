@@ -1,5 +1,6 @@
 # Build Storybook
-FROM ghcr.io/pnpm/pnpm:11.22.0@sha256:eba76954b37ec1ba6187f0adb39caee1e31733194857eedd01319da0af3fa00d AS builder
+# pnpm 12.29.0 https://github.com/pnpm/pnpm/pkgs/container/pnpm/versions
+FROM ghcr.io/pnpm/pnpm@sha256:c1e1c5314d3d41c540c138073b33094f482ebbff3e8b6f80e3ad62157664377c AS builder
 
 RUN pnpm runtime set node 24 -g
 
