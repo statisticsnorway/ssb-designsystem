@@ -14,12 +14,12 @@
     "@storybook/react-vite": "11.0.2",
     "@types/react": "^19.3.3",
     "@types/react-dom": "^19.3.0",
-    "chromatic": "^18.15.3",
-    "concurrently": "^10.0.7",
+    "chromatic": "^18.17.0",
+    "concurrently": "^10.1.0",
     "storybook": "11.0.2"
   },
   "dependencies": {
-    "@navikt/aksel-icons": "^8.23.2",
+    "@navikt/aksel-icons": "^8.24.0",
     "@statisticsnorway/design-css": "workspace:^",
     "@statisticsnorway/design-react": "workspace:^",
     "clsx": "^2.1.1",
