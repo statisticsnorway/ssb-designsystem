@@ -44,7 +44,3 @@
 .listItem {
   margin-top: var(--ds-size-1);
 }
-
-.link {
-  color: var(--ds-color-text-subtle);
-}

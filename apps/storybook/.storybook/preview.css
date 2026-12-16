@@ -1,7 +1,7 @@
 body {
   font-family: var(--ds-font-family);
-  background-color: var(--ds-color-neutral-background-default);
-  color: var(--ds-color-neutral-text-default);
+  background-color: var(--ds-color-background-default);
+  color: var(--ds-color-text-default);
 }
 
 /* Remove hardcoded Storybook backgrounds so dark mode can show through */
@@ -17,7 +17,7 @@ body {
 
 /* Fix button colors in docs preview actions (Show code / Copy code) */
 .sbdocs-preview-actions button {
-  color: var(--ds-color-neutral-text-default);
+  color: var(--ds-color-text-default);
 }
 
 .sbdocs-content.sbdocs-content {
