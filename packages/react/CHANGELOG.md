@@ -1,5 +1,11 @@
 # @statisticsnorway/design-react
 
+## 0.3.1
+
+### Patch Changes
+
+- 737a10b16c58664ffc8f3bb887f7668ba2147708: Update Digdir dependencies from 1.24.1 to 1.25.0
+
 ## 0.3.0
 
 ### Minor Changes
