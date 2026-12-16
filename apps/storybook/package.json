@@ -5,7 +5,8 @@
   "scripts": {
     "dev": "concurrently \"pnpm --filter @statisticsnorway/design-css dev\" \"pnpm dev:only\"",
     "dev:only": "storybook dev -p 6006",
-    "build-storybook": "storybook build",
+    "build-storybook": "storybook build && node ../../scripts/generate-llms-txt.ts",
+    "llms": "node ../../scripts/generate-llms-txt.ts",
     "chromatic": "chromatic"
   },
   "devDependencies": {

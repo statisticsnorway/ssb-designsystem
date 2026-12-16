@@ -64,6 +64,10 @@ To verify that Storybook builds correctly (same step used by Chromatic):
 
     pnpm storybook:build
 
+The build also runs `scripts/generate-llms-txt.ts`, which writes `llms.txt` and a plain markdown version of each docs page
+(`docs/<slug>.md`) to `storybook-static/`. Set `LLMS_BASE_URL` (e.g. `https://example.ssb.no`) to get absolute links;
+otherwise the links are root-relative. To regenerate without rebuilding Storybook, run `pnpm --filter @statisticsnorway/storybook llms`.
+
 ## Manual publish (optional)
 
 It is still possible to publish manually if needed:
