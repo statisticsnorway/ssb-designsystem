@@ -1,5 +1,13 @@
 # @statisticsnorway/design-css
 
+## 0.3.1
+
+### Patch Changes
+
+- Update dependencies, including Digdir Designsystemet from 1.24.1 to 1.25.0.
+
+See the [Digdir release notes](https://github.com/digdir/designsystemet/releases/tag/v1.25.0) for details.
+
 ## 0.3.0
 
 ### Minor Changes
