@@ -1,5 +1,11 @@
 # @statisticsnorway/design-react
 
+## 0.3.2
+
+### Patch Changes
+
+- 7d788cd0003ec8056cc873c43ab8a1f78b1c802b: Update Digdir Designsystemet to 1.26.0.
+
 ## 0.3.1
 
 ### Patch Changes
