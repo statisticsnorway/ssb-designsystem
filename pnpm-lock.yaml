@@ -192,8 +192,8 @@ importers:
         specifier: 7.1.0
         version: 7.1.0
       '@digdir/designsystemet':
-        specifier: ^1.25.0
-        version: 1.25.0(@types/node@26.6.12)
+        specifier: ^1.26.0
+        version: 1.26.0(@types/node@26.6.12)
       '@types/node':
         specifier: ^26.6.12
         version: 26.6.12
@@ -256,12 +256,12 @@ importers:
   packages/css:
     dependencies:
       '@digdir/designsystemet-css':
-        specifier: ^1.25.0
-        version: 1.25.0
+        specifier: ^1.26.0
+        version: 1.26.0
     devDependencies:
       '@digdir/designsystemet-types':
-        specifier: ^1.25.0
-        version: 1.25.0
+        specifier: ^1.26.0
+        version: 1.26.0
       cssnano:
         specifier: ^10.1.1
         version: 10.1.1(postcss@8.5.35)
@@ -275,11 +275,11 @@ importers:
   packages/react:
     dependencies:
       '@digdir/designsystemet-react':
-        specifier: ^1.25.0
-        version: 1.25.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
+        specifier: ^1.26.0
+        version: 1.26.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@digdir/designsystemet-types':
-        specifier: ^1.25.0
-        version: 1.25.0
+        specifier: ^1.26.0
+        version: 1.26.0
       '@navikt/aksel-icons':
         specifier: ^8.24.0
         version: 8.24.0
@@ -485,23 +485,23 @@ packages:
     resolution: {integrity: sha512-gdkFe/Z4KU1q8Y5S3GYScXGcOnO56dgWwIs5+97Ij1VIKISItOIUlCXUq4VLbdnRclF+SSQ49sLsn3KeV111AA==}
     engines: {node: '>=20.19.0'}
 
-  '@digdir/designsystemet-css@1.25.0':
-    resolution: {integrity: sha512-w9XWJf6BtyK4ORdUeZUNf08ZFna1kvAZHBHIqzH0GpelOGlFOlwnGOCi+Znkfs1jdpG4d68Gm6TiUYpLDBZPzQ==}
+  '@digdir/designsystemet-css@1.26.0':
+    resolution: {integrity: sha512-FBefmiaMRDEwMC0KuyZnh818XHD1VPHBy2HifUwnjfMlpxyUtuUyEAs8pHVb5Vq1H9P6Y0/FVT7kqx1TpKXHqA==}
 
-  '@digdir/designsystemet-react@1.25.0':
-    resolution: {integrity: sha512-wBc9jwLyrZlWjZ0KmQy9X69O5ngOehPn4zt0M/2NQWMIU8A5H9IVp+BU8FWVZuWzsMLUXeaLLFtVbxYyGSqTqA==}
+  '@digdir/designsystemet-react@1.26.0':
+    resolution: {integrity: sha512-LXumM/QeMCHXkup4wtwTlkW4B6ch4DPoe5c0lzsKQPVSnmogSaMEH+lGKAuBuHUNfVAxerC0skhJN0inOfVZuA==}
     peerDependencies:
       react: '>=18.3.1 || ^19.0.0'
       react-dom: '>=18.3.1 || ^19.0.0'
 
-  '@digdir/designsystemet-types@1.25.0':
-    resolution: {integrity: sha512-3+xw3Cr9MzQbpTtEHhpWHfemC9hUncIS2GoI0qIF6GpakErAFDwiXcDt5//E20a4rp4z/o7j92zthOS92G3DRg==}
+  '@digdir/designsystemet-types@1.26.0':
+    resolution: {integrity: sha512-x7roZTu74TXVl7S/P+9MKp2EuFEvIY0Ab2K7ZSIlmK+2uvIAyI6VtO7nTarmxfNnmgveU2VST+/OIiEZKWg2dw==}
 
-  '@digdir/designsystemet-web@1.25.0':
-    resolution: {integrity: sha512-XWwfJ18F0kEEjMNnhPk7EKHMiRh/S9o4hY1mTeTW/VpxeW/JruycraTpl8jBHAgHqajr8+Q/eLr8DE5jvB7z5A==}
+  '@digdir/designsystemet-web@1.26.0':
+    resolution: {integrity: sha512-IYRiUWJki0p06LJagdLxYQp7xT4KvZfltRinvaPyOVBNokb9A1zF7CV1bFcKDz7sCmDoDLKyfqakZT7hUYir4g==}
 
-  '@digdir/designsystemet@1.25.0':
-    resolution: {integrity: sha512-TJVOdqsdKwnfvpTeDtrp9Up1ASSBc3HEHs2J3D9lBfUlqZv+oPwGXet3nP9M8NK2FdapubqytumffSvvpVvbJQ==}
+  '@digdir/designsystemet@1.26.0':
+    resolution: {integrity: sha512-PAPBdr87D0lNzrC7B49M5ZFg2oCELlcHzkgQDLWRwD9MN9GjUIxFbS26MW5DmOL80xu3UePWlObY77e9YJoDww==}
     engines: {node: '>=22.12.0'}
     hasBin: true
 
@@ -1157,8 +1157,8 @@ packages:
     resolution: {integrity: sha512-pOr5+q1fLYKwFN3LAJuGZEnfXDcQ73zqgDHMtGy+K+uIoUqyY+6MeDCWFwfu+4EFuq76I5EPFofoNAI+Bmmq4A==}
     engines: {node: '>=22.13'}
 
-  '@radix-ui/react-compose-refs@1.1.5':
-    resolution: {integrity: sha512-+48PbAAbq3didjJxa+OaWY2ZwgAKsNiRGyeHKszblZMQ+kcpd9pAaT11cMkGEie0vsOi3QdeTE6d5Fe3Gn61kA==}
+  '@radix-ui/react-compose-refs@1.1.7':
+    resolution: {integrity: sha512-e6g9aoeXgkZmhXjQAgEYEfZp9Pn7xu/RquJI2SkR+QvAZy6rMP2zUcZJOXcmzAL2/arwQrx69L+3KfkJsqNG7Q==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
@@ -1166,13 +1166,30 @@ packages:
       '@types/react':
         optional: true
 
-  '@radix-ui/react-slot@1.5.0':
-    resolution: {integrity: sha512-tyYd9ddPXAysAbdbD9eYxgwpCSv6f3PncqVSNKQFSR5lcJVLz3cb/pANDoYrLiHBpXv7skortyUgGUWsYuPPFQ==}
+  '@radix-ui/react-slot@1.5.4':
+    resolution: {integrity: sha512-S6syyy1ZBPCbkySPhdIPZ+3KrtQbghub6CE8tqioQr91yp7plc14vmv3tz28JPQrVk1mMxu24ypfFQCT5u1tIg==}
     peerDependencies:
       '@types/react': '*'
       react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
     peerDependenciesMeta:
       '@types/react':
+        optional: true
+
+  '@radix-ui/utils@0.0.6':
+    resolution: {integrity: sha512-gfiIWTTtCgsc9NdT89uJy7FVFpWQrmDUkhM1sPrT4t3EXuNTUzUH7g2HoLm3VH8IMOFoBCQ6E5bM8UMtIl+vzQ==}
+    peerDependencies:
+      '@types/react': '*'
+      '@types/react-dom': '*'
+      react: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+      react-dom: ^16.8 || ^17.0 || ^18.0 || ^19.0 || ^19.0.0-rc
+    peerDependenciesMeta:
+      '@types/react':
+        optional: true
+      '@types/react-dom':
+        optional: true
+      react:
+        optional: true
+      react-dom:
         optional: true
 
   '@rolldown/binding-android-arm-eabi@1.4.0':
@@ -3198,27 +3215,28 @@ snapshots:
 
   '@csstools/css-tokenizer@4.0.3': {}
 
-  '@digdir/designsystemet-css@1.25.0':
+  '@digdir/designsystemet-css@1.26.0':
     dependencies:
-      '@digdir/designsystemet-types': 1.25.0
+      '@digdir/designsystemet-types': 1.26.0
 
-  '@digdir/designsystemet-react@1.25.0(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+  '@digdir/designsystemet-react@1.26.0(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@digdir/designsystemet-types': 1.25.0
-      '@digdir/designsystemet-web': 1.25.0
+      '@digdir/designsystemet-types': 1.26.0
+      '@digdir/designsystemet-web': 1.26.0
       '@floating-ui/dom': 1.8.0
       '@floating-ui/react': 0.26.23(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
-      '@radix-ui/react-slot': 1.5.0(@types/react@19.3.3)(react@19.3.1)
+      '@radix-ui/react-slot': 1.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       '@tanstack/react-virtual': 3.14.34(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       clsx: 2.1.1
       react: 19.3.1
       react-dom: 19.3.1(react@19.3.1)
     transitivePeerDependencies:
       - '@types/react'
+      - '@types/react-dom'
 
-  '@digdir/designsystemet-types@1.25.0': {}
+  '@digdir/designsystemet-types@1.26.0': {}
 
-  '@digdir/designsystemet-web@1.25.0':
+  '@digdir/designsystemet-web@1.26.0':
     dependencies:
       '@floating-ui/dom': 1.8.0
       '@u-elements/u-combobox': 2.1.5
@@ -3226,10 +3244,10 @@ snapshots:
       '@u-elements/u-details': 1.0.0
       '@u-elements/u-tabs': 1.0.4
 
-  '@digdir/designsystemet@1.25.0(@types/node@26.6.12)':
+  '@digdir/designsystemet@1.26.0(@types/node@26.6.12)':
     dependencies:
       '@commander-js/extra-typings': 15.1.0(commander@15.1.0)
-      '@digdir/designsystemet-types': 1.25.0
+      '@digdir/designsystemet-types': 1.26.0
       '@inquirer/confirm': 6.4.2(@types/node@26.6.12)
       '@tokens-studio/sd-transforms': 2.0.3(style-dictionary@5.8.0)
       '@tokens-studio/types': 0.5.2
@@ -3736,18 +3754,29 @@ snapshots:
 
   '@pnpm/deps.graph-sequencer@1100.0.1': {}
 
-  '@radix-ui/react-compose-refs@1.1.5(@types/react@19.3.3)(react@19.3.1)':
+  '@radix-ui/react-compose-refs@1.1.7(@types/react@19.3.3)(react@19.3.1)':
     dependencies:
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
 
-  '@radix-ui/react-slot@1.5.0(@types/react@19.3.3)(react@19.3.1)':
+  '@radix-ui/react-slot@1.5.4(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
     dependencies:
-      '@radix-ui/react-compose-refs': 1.1.5(@types/react@19.3.3)(react@19.3.1)
+      '@radix-ui/react-compose-refs': 1.1.7(@types/react@19.3.3)(react@19.3.1)
+      '@radix-ui/utils': 0.0.6(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)
       react: 19.3.1
     optionalDependencies:
       '@types/react': 19.3.3
+    transitivePeerDependencies:
+      - '@types/react-dom'
+      - react-dom
+
+  '@radix-ui/utils@0.0.6(@types/react-dom@19.3.0(@types/react@19.3.3))(@types/react@19.3.3)(react-dom@19.3.1(react@19.3.1))(react@19.3.1)':
+    optionalDependencies:
+      '@types/react': 19.3.3
+      '@types/react-dom': 19.3.0(@types/react@19.3.3)
+      react: 19.3.1
+      react-dom: 19.3.1(react@19.3.1)
 
   '@rolldown/binding-android-arm-eabi@1.4.0':
     optional: true

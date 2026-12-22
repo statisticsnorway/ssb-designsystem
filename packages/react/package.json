@@ -36,8 +36,8 @@
     "react-dom": ">=18.3.1 || ^19.0.0"
   },
   "dependencies": {
-    "@digdir/designsystemet-react": "^1.25.0",
-    "@digdir/designsystemet-types": "^1.25.0",
+    "@digdir/designsystemet-react": "^1.26.0",
+    "@digdir/designsystemet-types": "^1.26.0",
     "@navikt/aksel-icons": "^8.24.0"
   },
   "devDependencies": {
