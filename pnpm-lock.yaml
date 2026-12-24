@@ -244,8 +244,8 @@ importers:
         specifier: ^19.3.0
         version: 19.3.0(@types/react@19.3.3)
       chromatic:
-        specifier: ^18.19.1
-        version: 18.19.1
+        specifier: ^19.0.3
+        version: 19.0.3
       concurrently:
         specifier: ^10.1.0
         version: 10.1.0
@@ -1687,8 +1687,8 @@ packages:
   chroma-js@3.3.0:
     resolution: {integrity: sha512-afEEP0zHO4dxwrqTllKSFWs83+u+htEsmyvSe8IPjKjrfy3qmNk+vpWAdpbA2fJa14LTgkGyemC74J6v3HSUZA==}
 
-  chromatic@18.19.1:
-    resolution: {integrity: sha512-ejQXqLqce09Wb1SagdT9/lKKD1nntX2g6Y8ZonBl9y8RftjOTgP22lYmQLHJU0dYssGLWt+PjymlQIM4khAIqw==}
+  chromatic@19.0.3:
+    resolution: {integrity: sha512-PgMMOw6+FG4QVIF6XJ4Wz02SVOJa+su+e0nGlu7Ue0CFuE2GZHchqN1IsKjcpaOgReozVj/kcfN9RV7GlNopdQ==}
     engines: {node: '>=22.0.0'}
     hasBin: true
     peerDependencies:
@@ -4222,7 +4222,7 @@ snapshots:
 
   chroma-js@3.3.0: {}
 
-  chromatic@18.19.1:
+  chromatic@19.0.3:
     dependencies:
       semver: 7.8.6
 
